@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>山中柔太朗 | JYUTARO YAMANAKA - M!LK</title>
+    <!-- Tailwind CSS (スタイリング用) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Noto+Serif+JP:wght@200;300;400;600&family=Montserrat:wght@200;300;400&display=swap" rel="stylesheet">
+    
+    <style>
+        /* カスタムスタイルの定義 */
+        :root {
+            --color-crystal-white: #fcfcfc;
+            --color-silver-gray: #e2e2e2;
+            --color-text-main: #222222;
+            --color-text-sub: #777777;
+        }
+
+        body {
+            background-color: var(--color-crystal-white);
+            color: var(--color-text-main);
+            font-family: 'Noto Serif JP', serif;
+            -webkit-font-smoothing: antialiased;
+            overflow-x: hidden;
+        }
+
+        .font-en-serif {
+            font-family: 'Cormorant Garamond', serif;
+        }
+
+        .font-en-sans {
+            font-family: 'Montserrat', sans-serif;
+            letter-spacing: 0.1em;
+        }
+
+        /* 背景の装飾（クリスタルホワイトをイメージした光のグラデーション） */
+        .bg-glow {
+            position: fixed;
+            top: -20%;
+            left: -10%;
+            width: 70vw;
+            height: 70vw;
+            background: radial-gradient(circle, rgba(255,255,255,1) 0%, rgba(240,242,245,0.5) 50%, rgba(252,252,252,0) 80%);
+            border-radius: 50%;
+            z-index: -1;
+            filter: blur(40px);
+        }
+        
+        .bg-glow-2 {
+            position: fixed;
+            bottom: -20%;
+            right: -10%;
+            width: 60vw;
+            height: 60vw;
+            background: radial-gradient(circle, rgba(255,255,255,1) 0%, rgba(230,235,240,0.3) 50%, rgba(252,252,252,0) 80%);
+            border-radius: 50%;
+            z-index: -1;
+            filter: blur(60px);
+        }
+
+        /* アニメーション */
+        .fade-in-up {
+            opacity: 0;
+            transform: translateY(30px);
+            animation: fadeInUp 1.2s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+        }
+
+        .delay-100 { animation-delay: 0.1s; }
+        .delay-300 { animation-delay: 0.3s; }
+        .delay-500 { animation-delay: 0.5s; }
+        .delay-700 { animation-delay: 0.7s; }
+
+        @keyframes fadeInUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* 区切り線 */
+        .crystal-line {
+            height: 1px;
+            background: linear-gradient(90deg, transparent, var(--color-silver-gray), transparent);
+            width: 100%;
+            margin: 3rem 0;
+        }
+
+        /* プロフィールテーブル */
+        .profile-table th {
+            text-align: left;
+            font-weight: 400;
+            color: var(--color-text-sub);
+            padding: 1rem 0;
+            border-bottom: 1px solid #f0f0f0;
+            width: 30%;
+            font-size: 0.9rem;
+        }
+        .profile-table td {
+            padding: 1rem 0 1rem 1rem;
+            border-bottom: 1px solid #f0f0f0;
+            font-weight: 300;
+            font-size: 1rem;
+        }
+    </style>
+</head>
+<body class="relative min-h-screen">
+    
+    <!-- 背景の光効果 -->
+    <div class="bg-glow"></div>
+    <div class="bg-glow-2"></div>
+
+    <div class="max-w-4xl mx-auto px-6 py-20 lg:py-32">
+        
+        <!-- Header / Hero Section -->
+        <header class="text-center fade-in-up">
+            <p class="font-en-sans text-xs text-gray-400 tracking-[0.3em] mb-4 uppercase">M!LK / Actor / Model</p>
+            <h1 class="font-en-serif text-5xl md:text-7xl lg:text-8xl tracking-wider mb-2 font-light">
+                Jyutaro Yamanaka
+            </h1>
+            <h2 class="text-xl md:text-2xl text-gray-500 font-light tracking-widest mb-12">
+                山中 柔太朗
+            </h2>
+            
+            <div class="inline-flex items-center justify-center space-x-3 mb-8">
+                <span class="w-12 h-[1px] bg-gray-300"></span>
+                <p class="font-en-serif italic text-gray-500 text-lg">Crystal White</p>
+                <span class="w-12 h-[1px] bg-gray-300"></span>
+            </div>
+        </header>
+
+        <!-- Image Placeholder & Intro Section -->
+        <section class="mt-10 fade-in-up delay-300">
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <!-- 写真エリア（ご自身の画像URLに差し替えてください） -->
+                <div class="w-full md:w-1/2 aspect-[3/4] bg-white border border-gray-100 shadow-sm p-3 relative group">
+                    <div class="w-full h-full overflow-hidden bg-gray-100">
+                        <!-- srcのURLを実際の画像ファイル名（例: jyutaro.jpg）に変更してください -->
+                        <img src="https://placehold.co/600x800/f0f0f0/cccccc?text=Photo" alt="山中柔太朗" class="w-full h-full object-cover transition duration-700 group-hover:scale-105">
+                    </div>
+                </div>
+
+                <!-- イントロダクション -->
+                <div class="w-full md:w-1/2 leading-loose font-light text-gray-600 text-sm md:text-base text-justify">
+                    <p class="mb-6">
+                        2001年12月23日生まれ、栃木県足利市出身。<br>
+                        5人組ダンスボーカルグループ「M!LK」のメンバー。担当カラーは『クリスタルホワイト』。
+                    </p>
+                    <p class="mb-6">
+                        ファッションについて人一倍強い興味と感性を持ち、趣味の衣装製作では独創的なセンスを発揮。M!LKの衣装ディレクションにも携わるなど、グループの中でも独自の存在感を示している。
+                    </p>
+                    <p>
+                        気品ある端正なビジュアルから“柔様（じゅうさま）”の愛称で親しまれる一方、幼少期から10年間打ち込んだサッカー（栃木県選抜）で培った体育会系な一面や、誰とでもフラットに接する人懐っこい素顔も魅力。俳優としても数々の話題作に出演し、ネクストブレイクとして注目を集めている。
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <div class="crystal-line fade-in-up delay-500"></div>
+
+        <!-- Profile Details Section -->
+        <section class="fade-in-up delay-500">
+            <h3 class="font-en-sans text-2xl tracking-[0.2em] mb-10 text-center">PROFILE</h3>
+            
+            <div class="max-w-2xl mx-auto">
+                <table class="profile-table w-full">
+                    <tbody>
+                        <tr>
+                            <th>Birth Date</th>
+                            <td>2001年12月23日</td>
+                        </tr>
+                        <tr>
+                            <th>Birthplace</th>
+                            <td>栃木県 足利市<br><span class="text-xs text-gray-400">※「とちぎ未来大使」就任</span></td>
+                        </tr>
+                        <tr>
+                            <th>Member Color</th>
+                            <td>クリスタルホワイト (Crystal White)</td>
+                        </tr>
+                        <tr>
+                            <th>Hobbies</th>
+                            <td>衣装製作、動画鑑賞</td>
+                        </tr>
+                        <tr>
+                            <th>Special Skills</th>
+                            <td>サッカー（5歳より10年間・栃木県選抜）、服飾コーディネート</td>
+                        </tr>
+                        <tr>
+                            <th>Group</th>
+                            <td>M!LK (2018年8月加入)</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Skills / Charm Point Section -->
+        <section class="mt-20 fade-in-up delay-700">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Fashion -->
+                <div class="p-8 border border-gray-100 bg-white/50 backdrop-blur-sm rounded-sm text-center">
+                    <div class="text-gray-300 flex justify-center mb-4">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M14.121 14.121L19 19m-7-7l7-7m-7 7l-2.879 2.879M12 12L9.121 9.121m0 5.758a3 3 0 10-4.243 4.243 3 3 0 004.243-4.243zm0-5.758a3 3 0 10-4.243-4.243 3 3 0 004.243 4.243z"></path></svg>
+                    </div>
+                    <h4 class="font-en-sans tracking-widest text-sm mb-3">FASHION & DESIGN</h4>
+                    <p class="text-xs text-gray-500 leading-relaxed font-light">
+                        類稀なるファッションセンスの持ち主。自身の服飾コーディネートだけでなく、衣装製作も特技とし、クリエイティビティを発揮している。自身のプロデュースブランド「CEL-CEL」も手掛ける。
+                    </p>
+                </div>
+                <!-- Soccer -->
+                <div class="p-8 border border-gray-100 bg-white/50 backdrop-blur-sm rounded-sm text-center">
+                    <div class="text-gray-300 flex justify-center mb-4">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 7l-3 4h6l-3-4zM12 17l-3-4h6l-3 4zM7 12l4-3v6l-4-3zM17 12l-4-3v6l4-3z"></path></svg>
+                    </div>
+                    <h4 class="font-en-sans tracking-widest text-sm mb-3">SOCCER</h4>
+                    <p class="text-xs text-gray-500 leading-relaxed font-light">
+                        5歳から10年間クラブチームに所属し、栃木県選抜にも選ばれた実力派。端正な顔立ちからは想像がつかないような体育会系で礼儀正しい一面も持ち合わせている。
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="mt-32 text-center fade-in-up delay-700">
+            <p class="font-en-sans text-xs text-gray-400 tracking-[0.2em] uppercase mb-4">Official Links</p>
+            <div class="flex justify-center space-x-6 mb-12">
+                <!-- ダミーリンクとして設置 -->
+                <a href="#" class="text-gray-400 hover:text-gray-800 transition duration-300 text-sm font-en-sans tracking-wider">Instagram</a>
+                <a href="#" class="text-gray-400 hover:text-gray-800 transition duration-300 text-sm font-en-sans tracking-wider">Website</a>
+            </div>
+            <p class="text-xs text-gray-300 font-en-sans">&copy; 2026 Jyutaro Yamanaka Profile Page Concept.</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
